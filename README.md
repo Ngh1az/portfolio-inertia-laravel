@@ -77,37 +77,3 @@ docker login
 docker push ngh1az/portfolio-inertia:latest
 ```
 
-## Tính năng
-
-- Theme switcher (Light/Dark mode)
-- Scroll fade-in animations
-- Responsive design
-- Contact form với LocalStorage
-- Component-based architecture
-- TypeScript support
-
-## Công nghệ sử dụng
-
-- Laravel 12
-- Inertia.js 2.0
-- React 19
-- TypeScript
-- Tailwind CSS 4
-- Vite 7
-
-## Cấu trúc thư mục
-
-```
-resources/js/
-├── components/     # React components
-├── hooks/          # Custom hooks
-├── pages/          # Inertia pages
-└── types/          # TypeScript types
-
-app/Http/
-└── Controllers/    # Laravel controllers
-```
-
-## License
-
-MIT License
